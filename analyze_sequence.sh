@@ -11,7 +11,7 @@
 ##  se evalúan como puntos de interes: La longitud total de la secuencia, la identificación del nucleótido inicial y final de cada secuencia,
 ##  el porcentaje de contenido GC, obteniendo dos decimales de precisión y la búsqueda de patrónes de interés, para posible identificación
 ##  de mutaciones. Para este último punto, se realizarán informes al usuario con los hallazgos encontrados, y si se realizan acciones, así
-##  como el despliegue de los cambios realizados. El script tiene intervalos de de descanso para mayor comodidad de lectura a la hora de realizar
+##  como el despliegue de los cambios realizados. El script tiene intervalos de descanso para mayor comodidad de lectura a la hora de realizar
 ##  el análisis, pero puede omitirse y generar un archivo de salida para su posterior lectura. 
 ##               
 ##
