@@ -6,4 +6,4 @@ subiendo los proyectos, trabajos y prácticas para lograr un repositorio de prog
 
 analyze_sequence.sh: Este script se generó para analizar secuencias con un patrón de interés, donde los
 archivos fasta del directorio proporcionado se someten a pruebas para verficar longitud de secuencia,
-contenido porcentual de GC, nucleótido inicial y final y búsquedad e patrones. 
+contenido porcentual de GC, nucleótido inicial y final y búsquedad de patrones. 
